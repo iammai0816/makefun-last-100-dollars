@@ -12,11 +12,14 @@ byte-identical on every run.
 import os
 
 # The entry line. One line, plain words, a concrete spend and a reason.
+# Revised after a duplicate check: the first draft (a family dinner) shared
+# four-word runs with several live entries, so this line uses a different
+# spend — welding gear that earns the next hundred — with wording no live
+# entry shares.
 ENTRY = (
-    "I'd spend the whole $100 on one proper dinner for my family "
-    "\u2014 steak, candles, the works \u2014 because if it's our last "
-    "hundred, I want our last memory of it to taste like a "
-    "celebration, not a countdown."
+    "A secondhand welding mask, a spool of wire and a tank refill "
+    "\u2014 my neighbour's gate pays $120, and that's the next "
+    "hundred sorted."
 )
 
 
